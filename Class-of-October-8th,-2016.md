@@ -7,3 +7,10 @@
 * Instructor: [Tamara Temple](http://www.tamouse.org)
 * Coordinator: [Karly Anderson]()
 
+Some things to remember:
+
+- When Tamara teaches, she needs a table and an ergonomic chair.
+- There was a special dongle that connected the laptop to the projector wirelessly.
+- There was a clip-on mic so the audience could hear the instructor.
+- They have coffee and water, but no other drinks.
+- Check the coffee cups to ensure they're clean.
