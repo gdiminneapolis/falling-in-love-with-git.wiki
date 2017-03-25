@@ -1,0 +1,13 @@
+Here's just a few notes to remind me how to set up for teaching the class.
+
+1. Ensure remote login is turned on for all users
+1. Create a student user on the local machine
+1. Set screen resolution down
+
+During class
+
+- remember to pause for questions
+- ask if there are questions
+- emphasise command line syntax
+- take time for students to get used to the command line
+- explain file system 
