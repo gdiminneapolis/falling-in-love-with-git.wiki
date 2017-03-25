@@ -19,3 +19,5 @@ Here's just a few notes to remind me how to set up for teaching the class.
 - emphasise command line syntax
 - take time for students to get used to the command line
 - explain file system 
+
+- permissions on Windows systems are 777 all the time
