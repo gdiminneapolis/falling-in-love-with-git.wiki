@@ -21,3 +21,4 @@ Here's just a few notes to remind me how to set up for teaching the class.
 - explain file system 
 
 - permissions on Windows systems are 777 all the time
+- `git help` in windows opens in the browser
