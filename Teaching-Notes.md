@@ -8,6 +8,10 @@ Here's just a few notes to remind me how to set up for teaching the class.
 1. Create a student user on the local machine
 1. Set screen resolution down
 
+#### Slides
+
+- Update WiFi info for venue
+
 ##  During class
 
 - remember to pause for questions
