@@ -1,5 +1,9 @@
 Here's just a few notes to remind me how to set up for teaching the class.
 
+Before class
+
+Demonstration environment:
+
 1. Ensure remote login is turned on for all users
 1. Create a student user on the local machine
 1. Set screen resolution down
